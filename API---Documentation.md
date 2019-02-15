@@ -1,1 +1,1 @@
-[Interactive documentation](staging.api.sensors.africa/docs)
+[Interactive documentation](https://staging.api.sensors.africa/docs)
