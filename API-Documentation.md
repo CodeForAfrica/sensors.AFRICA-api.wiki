@@ -35,9 +35,9 @@ http://api.sensors.africa/v1/sensor/{apiID}/ - all measurements of the last 5 mi
 
 [WIP] http://api.sensors.africa/static/v2/data.temp.min.json - same as data.json but temp./humidity/air pressure sensors only  
 
-[WIP] http://api.sensors.africa/v2/cities - get all supported cities  
+http://api.sensors.africa/v2/cities - get all supported cities  
 
-[WIP] http://api.sensors.africa/v2/data/air - get average, min and max for air data for all cities 
+http://api.sensors.africa/v2/data/air - get average, min and max for air data for all cities 
 
 * city = {city slug} ; filter city using slug e.g. dar-es-salaam. [Example](http://api.sensors.africa/v2/data/air/?city=nairobi)   
 * from = {YYYY-mm-dd} ; filter results from date. [Example](http://api.sensors.africa/v2/data/air/?city=nairobi&from=2019-01-01)
